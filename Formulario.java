@@ -58,7 +58,6 @@ function setFieldError(input, errorEl, message) {
   return true;
 }
 
-// 1. Telefone: DDD + número (10 ou 11 números), sem letras
 function validarTelefone(valor) {
   const limpo = valor.trim();
   if (!limpo) {
@@ -74,7 +73,6 @@ function validarTelefone(valor) {
   return "";
 }
 
-// 2. E-mail: formato com @ e domínio
 function validarEmail(valor) {
   const email = valor.trim();
   const regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -84,7 +82,6 @@ function validarEmail(valor) {
   return "";
 }
 
-// 3. CPF: 11 números e cálculo dos dígitos verificadores
 function validarCPF(valor) {
   const digitos = apenasDigitos(valor);
 
@@ -119,7 +116,6 @@ function validarCPF(valor) {
   return "";
 }
 
-// 4. Data de nascimento: aceita DD/MM/AAAA ou AAAA-MM-DD, valida calendário real e não futura
 function validarDataNascimento(valor) {
   const texto = valor.trim();
   if (!texto) {
